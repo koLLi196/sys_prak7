@@ -1,0 +1,3 @@
+﻿  snake.cpp
+C:\system\Мезенцев\prak7_sys\snake\snake.cpp(166,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  snake.vcxproj -> C:\system\Мезенцев\prak7_sys\snake\x64\Debug\snake.exe
